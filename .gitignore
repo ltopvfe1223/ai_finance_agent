@@ -1,0 +1,31 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Milvus 本地向量库文件
+*.db
+*.db.lock
+
+# 日志、缓存
+logs/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+
+# 上传文件资产
+upload_files/
+asset/
+
+# 环境密钥
+.env
+.env.local
+
+# Gradio/Chainlit 缓存
+.chainlit/
+.gradio/
+
+# 编译、临时文件
+*.tmp
+*.bak
